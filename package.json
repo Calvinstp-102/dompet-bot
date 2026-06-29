@@ -1,0 +1,22 @@
+{
+  "name": "dompet-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Bot Telegram pencatat keuangan (Vercel webhook + Supabase + Gemini OCR)",
+  "scripts": {
+    "set-webhook": "tsx scripts/set-webhook.ts",
+    "delete-webhook": "tsx scripts/delete-webhook.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "grammy": "^1.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@vercel/node": "^3.0.0",
+    "dotenv": "^16.4.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
