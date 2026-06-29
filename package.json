@@ -6,6 +6,7 @@
   "scripts": {
     "set-webhook": "tsx scripts/set-webhook.ts",
     "delete-webhook": "tsx scripts/delete-webhook.ts",
+    "set-commands": "tsx scripts/set-commands.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
